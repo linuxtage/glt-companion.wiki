@@ -1,5 +1,5 @@
-Clone the glt-companion git repo
+Clone the glt-companion git repo  
 Create a new remote fosdem: https://github.com/cbeyls/fosdem-companion-android
 
-pull the changes from new remote
+pull the changes from new remote  
 Merge conflicts
